@@ -1,0 +1,30 @@
+01vedio:
+	網址：https://www.pexels.com/download/video/6963730/
+	檔名：6963730-hd_1080_1920_24fps.mp4(main_coffee.mp4)
+	日期：20261204
+	時間軸：00:00:03:00 - 00:00:17:19
+
+
+02image:
+	網址：https://images.pexels.com/photos/34382035/pexels-photo-34382035.jpeg
+	檔名：pexels-nui-malama-169330637-34382035.jpg(img_coffee.jpg)
+	日期：20261204
+	時間軸：00:00:00:00 - 00:00:03:00
+	關鍵影格1: 00:00:00:00、屬性：opacity=20
+	關鍵影格2: 00:00:01:00、屬性：opacity=100
+	關鍵影格3: 00:00:02:00、屬性：opacity=100
+	關鍵影格4: 00:00:03:00、屬性：opacity=20
+
+03audio:
+	網址：https://pixabay.com/music/christmas-christmas-tune-645249/
+	檔名：twisterium-christmas-tune-645249.mp3(bgm.mp3)
+	日期：20261204
+	時間軸：00:00:00:00 - 00:00:17:19
+
+text:
+	文字內容: 濃、純、香
+	時間軸：00:00:00:00 - 00:00:03:00
+	關鍵影格1: 00:00:00:00、屬性：opacity=20
+	關鍵影格2: 00:00:01:00、屬性：opacity=100
+	關鍵影格3: 00:00:02:00、屬性：opacity=100
+	關鍵影格4: 00:00:03:00、屬性：opacity=20
